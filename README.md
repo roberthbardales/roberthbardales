@@ -4,7 +4,7 @@
 
 Desarrollo aplicaciones web con **Python y Django**: sistemas de gestión (ERP, inventario, ventas, RR. HH.), e-commerce con pasarela de pagos, autenticación con JWT y APIs REST, y chat en tiempo real con WebSockets. También trabajo con **FastAPI** y con frontends en **Bootstrap** y **Tailwind CSS** sobre **PostgreSQL**. Además, creo tiendas online con **WordPress y WooCommerce** con pago por **Yape**.
 
-🌐 **Web principal:** [gipixperu.com](https://gipixperu.com)
+🌐 **Web principal:** [gipixperu.com](https://gipixperu.com) · 📄 **CV:** [Ver mi CV](https://bardalesweb.duckdns.org/sobre_mi/)
 
 ---
 
@@ -122,5 +122,6 @@ Desarrollo aplicaciones web con **Python y Django**: sistemas de gestión (ERP, 
 ## 📫 Contacto
 
 - Web: [gipixperu.com](https://gipixperu.com)
+- CV: [bardalesweb.duckdns.org/sobre_mi](https://bardalesweb.duckdns.org/sobre_mi/)
 - GitHub: [@roberthbardales](https://github.com/roberthbardales)
 <!-- Agrega aquí tu LinkedIn / correo -->
