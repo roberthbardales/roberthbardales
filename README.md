@@ -1,16 +1,88 @@
-## Hi there 👋
+# Hola, soy Roberth Bardales 👋
 
-<!--
-**roberthbardales/roberthbardales** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ingeniero de software**
 
-Here are some ideas to get you started:
+Desarrollo aplicaciones web con **Python y Django**: sistemas de gestión (ERP, inventario, ventas, RR. HH.), e-commerce con pasarela de pagos, autenticación con JWT y APIs REST, y chat en tiempo real con WebSockets. También trabajo con **FastAPI** y con frontends en **Bootstrap** y **Tailwind CSS** sobre **PostgreSQL**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tecnologías
+
+**Backend**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![WebSockets](https://img.shields.io/badge/Django_Channels-WebSockets-44B78B?style=for-the-badge&logo=django&logoColor=white)
+
+**Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+
+**Base de datos, servicios y herramientas**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-00B1EA?style=for-the-badge&logo=mercadopago&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+## 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [blog2025](https://github.com/roberthbardales/blog2025) | Blog con funciones de red social: entradas con editor enriquecido, comentarios y likes, amigos, favoritos por grupos, notas personales y chat privado en tiempo real. | Django · DRF + JWT · Channels · PostgreSQL · Firebase Auth · Bootstrap |
+| [ecommerce2026](https://github.com/roberthbardales/ecommerce2026) | Tienda en línea con catálogo, carrito, pedidos y pagos integrados con Mercado Pago. | Django · PostgreSQL · Mercado Pago · Bootstrap · jQuery |
+| [demo2026](https://github.com/roberthbardales/demo2026) | ERP con módulos de Recursos Humanos, Inventario y Ventas, control de acceso por roles y reportes. | Django · PostgreSQL · Bootstrap · openpyxl · ReportLab |
+| [catalogo2026](https://github.com/roberthbardales/catalogo2026) | Catálogo de productos B2B con carrito de cotización, inventario y envío de solicitudes desde la web. | Django · PostgreSQL · Bootstrap |
+| [reserva](https://github.com/roberthbardales/reserva) | Sistema de reserva de citas para una clínica con varias sedes, doctores con horarios y distintos roles de usuario. | Django · PostgreSQL · Bootstrap |
+| [jwt2026](https://github.com/roberthbardales/jwt2026) | Autenticación y gestión de usuarios con roles, interfaz web y API REST protegida con JWT. | Django · DRF · SimpleJWT · PostgreSQL · Tailwind CSS |
+| [pasarela2026](https://github.com/roberthbardales/pasarela2026) | Integración de pasarela de pagos con Mercado Pago para un catálogo de productos. | Django · Mercado Pago · PostgreSQL · Bootstrap |
+| [chat2025](https://github.com/roberthbardales/chat2025) | Chat en tiempo real con WebSockets. | Django · Django Channels |
+
+---
+
+## 📂 Otros proyectos
+
+- [autenticaciondjango](https://github.com/roberthbardales/autenticaciondjango) — Autenticación y gestión de usuarios con roles (Django, PostgreSQL, Tailwind CSS).
+- [autenticacionfastapi](https://github.com/roberthbardales/autenticacionfastapi) — Proyecto base de API REST con FastAPI y plantillas Jinja2.
+- [erp2026](https://github.com/roberthbardales/erp2026) — ERP en desarrollo: usuarios con email y roles (Django, PostgreSQL).
+- [market](https://github.com/roberthbardales/market) — Sistema de ventas con productos, caja y ventas (Django, Foundation, PostgreSQL).
+- [scraping](https://github.com/roberthbardales/scraping) — Script en Python que consulta ofertas de empleo y genera un reporte HTML filtrado.
+- [plantilla](https://github.com/roberthbardales/plantilla) · [plantilla_django](https://github.com/roberthbardales/plantilla_django) — Plantillas base para iniciar proyectos Django con Bootstrap.
+
+**Aprendizaje y práctica**
+
+- [biblioteca](https://github.com/roberthbardales/biblioteca) · [biblioteca2](https://github.com/roberthbardales/biblioteca2) — Gestión de biblioteca: autores, libros y lectores (Django, Bootstrap).
+- [blog](https://github.com/roberthbardales/blog) · [blogtwo](https://github.com/roberthbardales/blogtwo) · [blogfunciones](https://github.com/roberthbardales/blogfunciones) — Blogs con Django y Bootstrap (vistas basadas en clases y en funciones).
+- [empleado](https://github.com/roberthbardales/empleado) — Gestión de empleados y departamentos (Django, Foundation).
+
+---
+
+## 🔒 Proyectos privados
+
+- **asistente_contable_ia** — FastAPI + Next.js
+- **chatbot2026** — Django + WhatsApp + IA
+
+---
+
+## 📊 Estadísticas
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=roberthbardales&show_icons=true&theme=tokyonight" alt="Estadísticas de GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=roberthbardales&layout=compact&theme=tokyonight" alt="Lenguajes más usados" />
+</p>
+
+---
+
+## 📫 Contacto
+
+- GitHub: [@roberthbardales](https://github.com/roberthbardales)
+<!-- Agrega aquí tu LinkedIn / correo -->
