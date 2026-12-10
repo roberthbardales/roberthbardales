@@ -10,7 +10,7 @@ Desarrollo aplicaciones web con **Python y Django**: sistemas de gestión (ERP, 
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| asistente_contable_ia 🔒 | Asistente contable con IA. | FastAPI · Next.js |
+| asistente_contable_ia 🔒<br>[🌐 Ver demo](https://contable-ia.duckdns.org/) | Asistente contable con IA. | FastAPI · Next.js |
 | chatbot2026 🔒<br>[🌐 Ver demo](https://chat.gipixperu.com) | Chatbot de WhatsApp con IA. | Django · WhatsApp · IA |
 | chatbot2 🔒 | Panel web para atender conversaciones de WhatsApp con respuestas automáticas generadas por IA. | Django · PostgreSQL · WhatsApp · IA |
 
