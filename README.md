@@ -70,6 +70,9 @@ Desarrollo aplicaciones web con **Python y Django**: sistemas de gestión (ERP, 
 
 - **asistente_contable_ia** — FastAPI + Next.js
 - **chatbot2026** — Django + WhatsApp + IA
+- **chatbot2** — Panel web para atender conversaciones de WhatsApp con respuestas automáticas generadas por IA — Django + PostgreSQL + WhatsApp + IA
+- **beca_azul2026** — Sistema de control de empresas, trabajadores y sus certificados de seguridad, con roles y reportes — Django + PostgreSQL + Tailwind CSS + Celery
+- **beca_azul_2** — Gestión de empresas, trabajadores y certificados con notificaciones por correo — Django + PostgreSQL + Tailwind CSS
 
 ---
 
