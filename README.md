@@ -6,31 +6,24 @@ Desarrollo aplicaciones web con **Python y Django**: sistemas de gestión (ERP, 
 
 ---
 
-## 🛠️ Tecnologías
+## 🤖 IA
 
-**Backend**
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| asistente_contable_ia 🔒 | Asistente contable con IA. | FastAPI · Next.js |
+| chatbot2026 🔒 | Chatbot de WhatsApp con IA. | Django · WhatsApp · IA |
+| chatbot2 🔒 | Panel web para atender conversaciones de WhatsApp con respuestas automáticas generadas por IA. | Django · PostgreSQL · WhatsApp · IA |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![WebSockets](https://img.shields.io/badge/Django_Channels-WebSockets-44B78B?style=for-the-badge&logo=django&logoColor=white)
+---
 
-**Frontend**
+## 🛠️ Proyectos a medida
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| beca_azul2026 🔒 | Sistema de control de empresas, trabajadores y sus certificados de seguridad, con roles y reportes. | Django · PostgreSQL · Tailwind CSS · Celery |
+| beca_azul_2 🔒 | Gestión de empresas, trabajadores y certificados con notificaciones por correo. | Django · PostgreSQL · Tailwind CSS |
 
-**Base de datos, servicios y herramientas**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-00B1EA?style=for-the-badge&logo=mercadopago&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+> 🔒 Repositorios privados.
 
 ---
 
@@ -66,6 +59,43 @@ Desarrollo aplicaciones web con **Python y Django**: sistemas de gestión (ERP, 
 
 ---
 
+## 🧰 Tecnologías
+
+**Backend**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![WebSockets](https://img.shields.io/badge/Django_Channels-WebSockets-44B78B?style=for-the-badge&logo=django&logoColor=white)
+
+**Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+
+**Base de datos, servicios y herramientas**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-00B1EA?style=for-the-badge&logo=mercadopago&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+## 📊 Estadísticas
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=roberthbardales&show_icons=true&theme=tokyonight" alt="Estadísticas de GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=roberthbardales&layout=compact&theme=tokyonight" alt="Lenguajes más usados" />
+</p>
+
+---
+
 ## 📂 Otros proyectos
 
 - [autenticaciondjango](https://github.com/roberthbardales/autenticaciondjango) — Autenticación y gestión de usuarios con roles (Django, PostgreSQL, Tailwind CSS).
@@ -80,36 +110,6 @@ Desarrollo aplicaciones web con **Python y Django**: sistemas de gestión (ERP, 
 - [biblioteca](https://github.com/roberthbardales/biblioteca) · [biblioteca2](https://github.com/roberthbardales/biblioteca2) — Gestión de biblioteca: autores, libros y lectores (Django, Bootstrap).
 - [blog](https://github.com/roberthbardales/blog) · [blogtwo](https://github.com/roberthbardales/blogtwo) · [blogfunciones](https://github.com/roberthbardales/blogfunciones) — Blogs con Django y Bootstrap (vistas basadas en clases y en funciones).
 - [empleado](https://github.com/roberthbardales/empleado) — Gestión de empleados y departamentos (Django, Foundation).
-
----
-
-## 🤖 IA
-
-| Proyecto | Descripción | Stack |
-|---|---|---|
-| asistente_contable_ia 🔒 | Asistente contable con IA. | FastAPI · Next.js |
-| chatbot2026 🔒 | Chatbot de WhatsApp con IA. | Django · WhatsApp · IA |
-| chatbot2 🔒 | Panel web para atender conversaciones de WhatsApp con respuestas automáticas generadas por IA. | Django · PostgreSQL · WhatsApp · IA |
-
----
-
-## 🛠️ Proyectos a medida
-
-| Proyecto | Descripción | Stack |
-|---|---|---|
-| beca_azul2026 🔒 | Sistema de control de empresas, trabajadores y sus certificados de seguridad, con roles y reportes. | Django · PostgreSQL · Tailwind CSS · Celery |
-| beca_azul_2 🔒 | Gestión de empresas, trabajadores y certificados con notificaciones por correo. | Django · PostgreSQL · Tailwind CSS |
-
-> 🔒 Repositorios privados.
-
----
-
-## 📊 Estadísticas
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=roberthbardales&show_icons=true&theme=tokyonight" alt="Estadísticas de GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=roberthbardales&layout=compact&theme=tokyonight" alt="Lenguajes más usados" />
-</p>
 
 ---
 
