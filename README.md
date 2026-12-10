@@ -1,4 +1,4 @@
-# Hola, soy Roberth Bardales 👋
+# Hola, soy Russell Roberth Bardales M. 👋
 
 **Ingeniero de software**
 
