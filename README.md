@@ -11,7 +11,7 @@ Desarrollo aplicaciones web con **Python y Django**: sistemas de gestión (ERP, 
 | Proyecto | Descripción | Stack |
 |---|---|---|
 | asistente_contable_ia 🔒 | Asistente contable con IA. | FastAPI · Next.js |
-| chatbot2026 🔒 | Chatbot de WhatsApp con IA. | Django · WhatsApp · IA |
+| chatbot2026 🔒<br>[🌐 Ver demo](https://chat.gipixperu.com) | Chatbot de WhatsApp con IA. | Django · WhatsApp · IA |
 | chatbot2 🔒 | Panel web para atender conversaciones de WhatsApp con respuestas automáticas generadas por IA. | Django · PostgreSQL · WhatsApp · IA |
 
 ---
@@ -33,22 +33,22 @@ Desarrollo aplicaciones web con **Python y Django**: sistemas de gestión (ERP, 
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [ecommerce2026](https://github.com/roberthbardales/ecommerce2026) | Tienda en línea con catálogo, carrito, pedidos y pagos integrados con Mercado Pago. | Django · PostgreSQL · Mercado Pago · Bootstrap · jQuery |
+| [ecommerce2026](https://github.com/roberthbardales/ecommerce2026)<br>[🌐 Ver demo](https://tienda.gipixperu.com) | Tienda en línea con catálogo, carrito, pedidos y pagos integrados con Mercado Pago. | Django · PostgreSQL · Mercado Pago · Bootstrap · jQuery |
 | [pasarela2026](https://github.com/roberthbardales/pasarela2026) | Integración de pasarela de pagos con Mercado Pago para un catálogo de productos. | Django · Mercado Pago · PostgreSQL · Bootstrap |
-| [catalogo2026](https://github.com/roberthbardales/catalogo2026) | Catálogo de productos B2B con carrito de cotización, inventario y envío de solicitudes desde la web. | Django · PostgreSQL · Bootstrap |
+| [catalogo2026](https://github.com/roberthbardales/catalogo2026)<br>[🌐 Ver demo](https://catalogo.gipixperu.com) | Catálogo de productos B2B con carrito de cotización, inventario y envío de solicitudes desde la web. | Django · PostgreSQL · Bootstrap |
 
 ### 🏢 Sistemas de gestión
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [demo2026](https://github.com/roberthbardales/demo2026) | ERP con módulos de Recursos Humanos, Inventario y Ventas, control de acceso por roles y reportes. | Django · PostgreSQL · Bootstrap · openpyxl · ReportLab |
+| [demo2026](https://github.com/roberthbardales/demo2026)<br>[🌐 Ver demo](https://erp.gipixperu.com) | ERP con módulos de Recursos Humanos, Inventario y Ventas, control de acceso por roles y reportes. | Django · PostgreSQL · Bootstrap · openpyxl · ReportLab |
 | [reserva](https://github.com/roberthbardales/reserva) | Sistema de reserva de citas para una clínica con varias sedes, doctores con horarios y distintos roles de usuario. | Django · PostgreSQL · Bootstrap |
 
 ### 💬 Redes sociales y tiempo real
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [blog2025](https://github.com/roberthbardales/blog2025) | Blog con funciones de red social: entradas con editor enriquecido, comentarios y likes, amigos, favoritos por grupos, notas personales y chat privado en tiempo real. | Django · DRF + JWT · Channels · PostgreSQL · Firebase Auth · Bootstrap |
+| [blog2025](https://github.com/roberthbardales/blog2025)<br>[🌐 Ver demo](https://bardalesweb.duckdns.org) | Blog con funciones de red social: entradas con editor enriquecido, comentarios y likes, amigos, favoritos por grupos, notas personales y chat privado en tiempo real. | Django · DRF + JWT · Channels · PostgreSQL · Firebase Auth · Bootstrap |
 | [chat2025](https://github.com/roberthbardales/chat2025) | Chat en tiempo real con WebSockets. | Django · Django Channels |
 
 ### 🔐 Autenticación y APIs
