@@ -2,7 +2,9 @@
 
 **Ingeniero de software**
 
-Desarrollo aplicaciones web con **Python y Django**: sistemas de gestión (ERP, inventario, ventas, RR. HH.), e-commerce con pasarela de pagos, autenticación con JWT y APIs REST, y chat en tiempo real con WebSockets. También trabajo con **FastAPI** y con frontends en **Bootstrap** y **Tailwind CSS** sobre **PostgreSQL**.
+Desarrollo aplicaciones web con **Python y Django**: sistemas de gestión (ERP, inventario, ventas, RR. HH.), e-commerce con pasarela de pagos, autenticación con JWT y APIs REST, y chat en tiempo real con WebSockets. También trabajo con **FastAPI** y con frontends en **Bootstrap** y **Tailwind CSS** sobre **PostgreSQL**. Además, creo tiendas online con **WordPress y WooCommerce** con pago por **Yape**.
+
+🌐 **Web principal:** [gipixperu.com](https://gipixperu.com)
 
 ---
 
@@ -33,6 +35,7 @@ Desarrollo aplicaciones web con **Python y Django**: sistemas de gestión (ERP, 
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| Tienda WooCommerce (Gipix)<br>[🌐 Ver tienda](https://shop.gipixperu.com) | Tienda online en WordPress + WooCommerce con pago por Yape. | WordPress · WooCommerce · Yape |
 | [ecommerce2026](https://github.com/roberthbardales/ecommerce2026)<br>[🌐 Ver demo](https://tienda.gipixperu.com) | Tienda en línea con catálogo, carrito, pedidos y pagos integrados con Mercado Pago. | Django · PostgreSQL · Mercado Pago · Bootstrap · jQuery |
 | [pasarela2026](https://github.com/roberthbardales/pasarela2026) | Integración de pasarela de pagos con Mercado Pago para un catálogo de productos. | Django · Mercado Pago · PostgreSQL · Bootstrap |
 | [catalogo2026](https://github.com/roberthbardales/catalogo2026)<br>[🌐 Ver demo](https://catalogo.gipixperu.com) | Catálogo de productos B2B con carrito de cotización, inventario y envío de solicitudes desde la web. | Django · PostgreSQL · Bootstrap |
@@ -77,12 +80,15 @@ Desarrollo aplicaciones web con **Python y Django**: sistemas de gestión (ERP, 
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
 
 **Base de datos, servicios y herramientas**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-00B1EA?style=for-the-badge&logo=mercadopago&logoColor=white)
+![Yape](https://img.shields.io/badge/Yape-742284?style=for-the-badge&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
@@ -115,5 +121,6 @@ Desarrollo aplicaciones web con **Python y Django**: sistemas de gestión (ERP, 
 
 ## 📫 Contacto
 
+- Web: [gipixperu.com](https://gipixperu.com)
 - GitHub: [@roberthbardales](https://github.com/roberthbardales)
 <!-- Agrega aquí tu LinkedIn / correo -->
